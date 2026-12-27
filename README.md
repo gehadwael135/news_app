@@ -6,7 +6,8 @@ News from https://gnews.io with category tabs, dark mode, English/Arabic.
     flutter create .
     rm test/widget_test.dart
     flutter pub get
-    flutter run --dart-define=GNEWS_KEY=your_key
+    cp lib/secrets.example.dart lib/secrets.dart   # then put your key in it
+    flutter run
 
 For Android release builds add this to android/app/src/main/AndroidManifest.xml:
 
